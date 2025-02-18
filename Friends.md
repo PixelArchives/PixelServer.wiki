@@ -1,1 +1,1 @@
-List Friend related stuff here.
+List friend related stuff here.

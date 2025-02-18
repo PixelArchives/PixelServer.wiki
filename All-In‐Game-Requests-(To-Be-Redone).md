@@ -1,4 +1,4 @@
-# List of all game requests (And eplanation to them)
+# List of all game requests (And explanation to them)
 Note that as this server, this page is work in progress and context is subject to change.  
 This whole list will be redone in future and separated into multiple pages.  
 As of now, all effort is put into the server's code.
